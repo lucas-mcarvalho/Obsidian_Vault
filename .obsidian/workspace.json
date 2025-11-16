@@ -1,0 +1,257 @@
+{
+  "main": {
+    "id": "dccbc6f99c8795cb",
+    "type": "split",
+    "children": [
+      {
+        "id": "a82e03475d95be67",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "79b95cd2f5abc893",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sistemas-Digitais/ULA.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ULA"
+            }
+          },
+          {
+            "id": "45fb803560ffe68e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sistemas-Digitais/FlipFlops.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "FlipFlops"
+            }
+          },
+          {
+            "id": "25636862d3137983",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sistemas-Digitais/Circuitos Sequenciais e Elementos de Memoria.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Circuitos Sequenciais e Elementos de Memoria"
+            }
+          },
+          {
+            "id": "921c0485de602ffd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sistemas-Digitais/Registradores.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Registradores"
+            }
+          },
+          {
+            "id": "4493e32fa9f6798c",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Pasted image 20251115143956.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20251115143956"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6f0ad09d8b7821f6",
+    "type": "split",
+    "children": [
+      {
+        "id": "776f53bea9962455",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "849c3b165398c72d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "e55d4fa730ab4d9b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "1d69aec12224fa81",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7be11a4a6574bc16",
+    "type": "split",
+    "children": [
+      {
+        "id": "482814b6c7a2d608",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84bfe65e4f34b4e6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Comparadores.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Comparadores"
+            }
+          },
+          {
+            "id": "348a833a0b8b2a2a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Comparadores.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Comparadores"
+            }
+          },
+          {
+            "id": "fd5e5c6fecfca2ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6cea8f2c1494a596",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Comparadores.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Comparadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "921c0485de602ffd",
+  "lastOpenFiles": [
+    "Pasted image 20251116100156.png",
+    "Sistemas-Digitais/Circuitos Sequenciais e Elementos de Memoria.md",
+    "Sistemas-Digitais/Circuitos_Aritmeticos.md",
+    "Sistemas-Digitais/CMOS.md",
+    "Sistemas-Digitais/2025-10-08-173240_hyprshot.png",
+    "Sistemas-Digitais/Registradores.md",
+    "Pasted image 20251115155924.png",
+    "Pasted image 20251115143956.png",
+    "Pasted image 20251115143958.png",
+    "2025-10-30-144241_hyprshot.png",
+    "Pasted image 20251115151610.png",
+    "Pasted image 20251115151900.png",
+    "Pasted image 20251115152659.png",
+    "Pasted image 20251115153228.png",
+    "Pasted image 20251115153706.png",
+    "Sistemas-Digitais/Latchs.md",
+    "Sistemas-Digitais/FlipFlops.md",
+    "Sistemas-Digitais/ULA.md",
+    "Sistemas-Digitais/Memoria.md",
+    "Sistemas-Digitais/Comparadores.md",
+    "Sistemas-Digitais/Tempo de propagacao.md",
+    "Sistemas-Digitais/Circuitos_Combinacionais/Sem título.md",
+    "Teoria_Dos_Grafos/Capitulo 3 do livro.md",
+    "Sistemas-Digitais/Circuitos_Combinacionais",
+    "Teoria_Dos_Grafos",
+    "Bem-vindo.md",
+    "Sistemas-Digitais"
+  ]
+}
