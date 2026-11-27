@@ -13,3 +13,4 @@ A memoria de um circuito so tem duas possibilidades:
 [[Latchs]]
 [[FlipFlops]]
 [[Registradores]]
+[[Maquinas de estados Finitos]]]
