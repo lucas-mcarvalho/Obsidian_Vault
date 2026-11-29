@@ -1,0 +1,1 @@
+Ele verifica o  scause para saber a acao necessaria e se a instrucao for reinicializavel e corrigivel ele aplica a correcao e usa sepc para voltar ao progama principal , se for um erro que nao da pra resolver ele reporta a falha e reinicia o progama.
